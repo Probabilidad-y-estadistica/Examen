@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Web App de Probabilidad y Estadística</title>
+
+  <link rel="stylesheet" href="estilos.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+  <script src="funciones.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <h1>Web de Probabilidad y Estadística</h1>
+  </header>
+
+  <main>
+
+    <!-- INGRESO DE DATOS -->
+    <section class="card">
+      <h2>Ingreso de datos</h2>
+      <p>Ingresa mínimo 20 números separados por comas</p>
+
+      <textarea id="datosInput" placeholder="Ejemplo: 5, 8, 10, 12, 7..."></textarea>
+
+      <div class="buttons">
+        <button id="btnCalcular">Calcular</button>
+        <button id="btnAleatorios" class="secondary">Generar datos aleatorios</button>
+      </div>
+
+      <div class="output" id="datosMostrados"></div>
+    </section>
+
+    <!-- ESTADÍSTICA -->
+    <section class="card">
+      <h2>Estadística descriptiva</h2>
+
+      <div class="grid">
+        <div>Media: <span id="media">—</span></div>
+        <div>Mediana: <span id="mediana">—</span></div>
+        <div>Moda: <span id="moda">—</span></div>
+        <div>Mínimo: <span id="min">—</span></div>
+        <div>Máximo: <span id="max">—</span></div>
+        <div>Rango: <span id="rango">—</span></div>
+      </div>
+    </section>
+
+    <!-- TABLA -->
+    <section class="card">
+      <h2>Tabla de frecuencias</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Valor</th>
+            <th>fi</th>
+            <th>fr</th>
+            <th>Fi</th>
+            <th>Fr</th>
+          </tr>
+        </thead>
+        <tbody id="tablaFrecuencias">
+          <tr>
+            <td colspan="5">Sin datos</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- GRÁFICAS -->
+<section class="card">
+  <h2>Gráficas</h2>
+
+  <div class="charts">
+    <div class="chart-card">
+      <h3>Histograma</h3>
+      <canvas id="histograma"></canvas>
+    </div>
+
+    <div class="chart-card">
+      <h3>Polígono de frecuencias</h3>
+      <canvas id="poligono"></canvas>
+    </div>
+
+    <div class="chart-card">
+      <h3>Ojiva</h3>
+      <canvas id="ojiva"></canvas>
+    </div>
+
+    <div class="chart-card">
+      <h3>Diagrama de Pareto</h3>
+      <canvas id="paretoCanvas"></canvas>
+    </div>
+  </div>
+</section>
+    </section>
+    
+    <section class="card">
+        <h2>Operaciones con conjuntos</h2>
+
+        <input type="text" id="conjuntoA" placeholder="Conjunto A: 1,2,3">
+        <input type="text" id="conjuntoB" placeholder="Conjunto B: 3,4,5">
+
+        <div class="buttons">
+            <button id="btnConjuntos">Calcular</button>
+        </div>
+
+        <div class="output" id="resultadoConjuntos"></div>
+    </section>
+    <section class="card">
+  <h2>Probabilidad</h2>
+
+  <input type="number" id="favorables" placeholder="Casos favorables">
+  <input type="number" id="posibles" placeholder="Casos posibles">
+
+  <button id="btnProbabilidad">Calcular probabilidad</button>
+
+  <div class="output" id="resultadoProbabilidad"></div>
+</section>
+<section class="card">
+  <h2>Regla multiplicativa</h2>
+
+  <p>Evento A</p>
+  <input type="number" id="favA" placeholder="Casos favorables A">
+  <input type="number" id="posA" placeholder="Casos posibles A">
+
+  <p>Evento B</p>
+  <input type="number" id="favB" placeholder="Casos favorables B">
+  <input type="number" id="posB" placeholder="Casos posibles B">
+
+  <button id="btnRegla">Calcular</button>
+
+  <div class="output" id="resultadoRegla"></div>
+</section>
+<section class="card">
+  <h2>Diagrama de árbol</h2>
+
+  <p>Evento A</p>
+  <input type="number" id="arbolFavA" placeholder="Casos favorables A">
+  <input type="number" id="arbolPosA" placeholder="Casos posibles A">
+
+  <p>Evento B</p>
+  <input type="number" id="arbolFavB" placeholder="Casos favorables B">
+  <input type="number" id="arbolPosB" placeholder="Casos posibles B">
+
+  <button id="btnArbol">Calcular</button>
+
+  <div class="output" id="resultadoArbol"></div>
+</section>
+<section class="card">
+  <h2>Permutaciones y combinaciones</h2>
+
+  <input type="number" id="n" placeholder="n (total de elementos)">
+  <input type="number" id="r" placeholder="r (elementos a elegir)">
+
+  <div class="buttons">
+    <button id="btnPermutaciones">Permutaciones</button>
+    <button class="secondary" id="btnCombinaciones">Combinaciones</button>
+  </div>
+
+  <div class="output" id="resultadoPC"></div>
+</section>
+  </main>
+
+</body>
+</html>
